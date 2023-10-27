@@ -1,6 +1,6 @@
 # Présentation du contexte du projet
 
-Le client est Martin Fourmi, Entomologue spécialiste des fourmis travaillant comme chercheur au Musée des Sciences Naturelles. Il a besoin d'une simulation de colonie de fourmi pour des raison inconnue (à préciser avec le client).
+Le client est Martin Fourmi, Entomologue spécialiste des fourmis travaillant comme chercheur au Musée des Sciences Naturelles. Il a besoin d'une simulation de colonie de fourmi dans le cadre de ses recherches afin de tester de multiples scénarios.
 
 ## Parties prenantes du projet
 
@@ -18,7 +18,7 @@ Seul Mr Fourmi utilisera ce projet dans le cadre de ses recherches.
 ## Les fonctionnalités
 
 - Interface graphique de la fourmilière.
-- pouvoir changer les paramètres de départ lors du lancement d'une simulation (nombre de reines, nourriture, démographie de départ, race de fourmi, ...)
+- pouvoir changer les paramètres de départ lors du lancement d'une simulation (nombre de reines, nourriture, démographie de départ, race des fourmis, ...)
 - auto-gestion de la colonie via des IA.
 - Affichage des statistiques sur l'état de la fourmilière et de ces habitantes.
 - Système de phéromone.
@@ -29,7 +29,7 @@ Seul Mr Fourmi utilisera ce projet dans le cadre de ses recherches.
 
 ## Exigences non-fonctionnelles
 
-- charte graphique fourmi.
+- charte graphique à thème fourmi.
 
 ## Contrainte
 
