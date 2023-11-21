@@ -5,7 +5,7 @@ Le client est Martin Fourmi, Entomologue spécialiste des fourmis travaillant co
 ## Parties prenantes du projet
 
 Client: Monsieur Martin fourmi
-Prestataire: Mr Bastien Patureau et Mr Timothy Truong, membres du groupe 2TL-8
+Prestataire: Mr Bastien Patureau, Jerome Verkyndt et Mr Timothy Truong, membres du groupe 2TL-8
 
 ## Objectif
 
