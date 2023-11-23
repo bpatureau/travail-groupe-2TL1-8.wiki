@@ -17,15 +17,16 @@ Seul Mr Fourmi utilisera ce projet dans le cadre de ses recherches.
 
 ## Les fonctionnalités
 
-- Interface graphique de la fourmilière.
-- pouvoir changer les paramètres de départ lors du lancement d'une simulation (nombre de reines, nourriture, démographie de départ, race des fourmis, ...)
-- auto-gestion de la colonie via des IA.
-- Affichage des statistiques sur l'état de la fourmilière et de ces habitantes.
-- Système de phéromone.
-- passage du temps.
-- permettre de suavegarder l'état d'une simulation et pouvoir la charger plus tard.
-- Séparer les fourmis dans les différentes castes. (ouvirère, larve, reine, soldat, mâle).
-- Provoquer des évènements aléatoires sur la colonie.
+-Interface graphique de la fourmilière : Implémentation d’une interface 2D permettant de visualiser les galeries, les différentes fourmis composant la colonie ainsi que la nourriture (et à terme les phéromones ?).
+-Paramètres de départ de la simulation : L’utilisateur pourra avant chaque début de simulation décider de la valeur initiale de plusieurs paramètres tels que la race de fourmis, le nombre de reines, la quantité de nourriture initiale ou encore la taille de la colonie.
+-Auto-gestion de la colonie via IA (mdr)
+-Affichage de statistiques sur l’état de la fourmilière : durant la simulation, l’utilisateur devra pouvoir visualiser différentes informations sur l’état de la colonie, le nombre de fourmis en vie, la quantité de nourriture en stock, le nombre d’œufs, etc.
+-Système de phéromone : Les fourmis doivent pouvoir utiliser de manière réaliste différents types de phéromones, leurs permettant notamment de se déplacer ou d’acheminer la nourriture.
+-Passage du temps : L’utilisateur doit pouvoir agir sur la temporalité de la simulation en faisant défiler plus ou moins vite les jours passés dans la simulation.
+-Sauvegarde : Au début de la simulation, l’utilisateur se verra offrir la possibilité de lancer une simulation vierge ou bien de charger une simulation ayant déjà été jouée, par extension, à la fin de la simulation, l’utilisateur pourra si il le souhaite la sauvegarder.
+-Castes de fourmis : La colonie doit être composée des différentes variétés de castes à savoir ; Reine, mâle, soldat, ouvrière,…
+-Evènements aléatoires : Pour éviter la linéarité de la simulation, des évènements "aléatoires" pourront se produire, impactant plus ou moins fortement la vie de la colonie ; mort d'une certaine quantité de fourmis, perte de stock de nourriture, etc.
+
 
 ## Exigences non-fonctionnelles
 
