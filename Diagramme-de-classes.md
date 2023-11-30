@@ -1,2 +1,2 @@
 # Diagramme de classes pour le projet fourmis : 
-![fourmisDiagram](https://github.com/bpatureau/travail-groupe-2TL1-8/assets/91552132/7f8c777f-bdd4-4ac4-be7c-849055f45e21)
+<img width="726" alt="UML_fourmis2" src="https://github.com/bpatureau/travail-groupe-2TL1-8/assets/91552132/f065bdf5-9337-451c-9203-ce5450c09a6d">
